@@ -1,0 +1,1 @@
+En este ejercicio tenemos que hacer un menu con unas diferentes opciones que en este caso son insertar, eliminar, actualizar y mostrar las diferentes personas que hay en una tabla. Tenemos que utilizar los diferentes metodos hechos anteriormente para las diferentes acciones, todas ellas metidas dentro de un switch y un do-while.
